@@ -29,7 +29,7 @@ export const DesignSwitcher: React.FC<DesignSwitcherProps> = ({
             : 'text-white/75 hover:text-white'
         }`}
       >
-        1. kora
+        1. Dr. Chilli
       </button>
 
       <button
@@ -41,7 +41,7 @@ export const DesignSwitcher: React.FC<DesignSwitcherProps> = ({
             : 'text-white/75 hover:text-white'
         }`}
       >
-        2. Dr. Chilli
+        2. Dr. Chilli Classic
       </button>
     </div>
   );
